@@ -15,6 +15,10 @@ use below code to build the image from using git repo and create container for d
 
 https://github.com/ashok898/digital_marketing.git
 
+<img width="1460" height="842" alt="image" src="https://github.com/user-attachments/assets/eb9a8cde-d12d-44a6-9a9b-412397102858" />
+
+
+<img width="1565" height="822" alt="image" src="https://github.com/user-attachments/assets/51559e71-d863-4c73-99b1-44d9f0a293e8" />
 
 
 <img width="1356" height="717" alt="image" src="https://github.com/user-attachments/assets/b27e03cd-8513-44bd-9c77-3fd2e79cb993" />
