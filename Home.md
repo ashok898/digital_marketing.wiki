@@ -35,38 +35,71 @@ https://github.com/ashok898/digital_marketing.git
 
 
 pipeline{
+
     agent any
+
     stages{
+
         stage('code'){
+
             steps{
+
                 git branch: 'flm', url: 'https://github.com/ashok898/digital_marketing.git'
+
             }
+
         }
+
         stage('build'){
+
             steps{
+
                 sh 'docker build -t $acrloginservername/$repo:$tag 2128_tween_agency'
+
             }
+
         }
+
         stage('push'){
+
             steps{
+
                 script {
+
                    // This step should not normally be used in your script. Consult the inline help for details.
+
                     withDockerRegistry(credentialsId: 'acr-credentials', url: 'https://mydockerregistary.azurecr.io') {
+
                         sh 'docker push $acrloginservername/$repo:$tag '
+
                    // some block
+
                           }
+
                 }
+
             }
+
         }
+
             stage('deploy'){
+
                 steps{
+
                 sh 'docker run -itd --name $contname -p $contport:80 $acrloginservername/$repo:$tag'
+
                 }
+
             }
+
     }
+
     
 }
+<img width="1701" height="793" alt="image" src="https://github.com/user-attachments/assets/5a9ed3e2-d715-44b0-84e4-9f183e29c3d4" />
 
+
+<img width="1093" height="429" alt="image" src="https://github.com/user-attachments/assets/e644cab6-aca8-4e7b-b1fc-764feb53e78f" />
 
 <img width="1525" height="718" alt="image" src="https://github.com/user-attachments/assets/b9f49e7e-4bc0-4913-9cfe-ef3fc8895546" />
 
